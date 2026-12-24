@@ -18,3 +18,4 @@ langgraph==1.2.25
 prometheus-fastapi-instrumentator==7.1.0
 python-docx==1.2.0
 pypdf==6.4.1
+langchain-text-splitters
